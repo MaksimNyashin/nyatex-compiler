@@ -1,0 +1,10 @@
+.idea
+.mypy_cache
+__pycache__
+results/*
+cache.txt
+logs.txt
+res.txt
+test*
+logger.py
+pdf_bohr.py

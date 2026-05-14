@@ -1,0 +1,121 @@
+\angle =∠
+\deg=°
+\triangle =△
+\perp=⟂
+\vec =вектор
+
+\alpha=α
+\beta=β
+\gamma=γ
+\delta=δ
+\Delta=Δ
+\epsilon=ε
+\zeta=ζ
+\eta=η
+\theta=θ
+\xi=ξ
+\lambda=λ
+\mu=μ
+\nu=ν
+\pi=π
+\rho=ρ
+\sigma=σ
+\Sigma=Σ
+\tau=τ
+\phi=φ
+\psi=ψ
+\Omega=Ω
+\omega=ω
+
+\cap=∩
+\cup=∪
+\\=\
+\in=∈
+\notin=∉
+\subset=⊂
+\subseq=⊆
+\varnothing=∅
+\forall=∀
+\exists=∃
+\nexists=∄
+
+\neq=≠
+\le=≤
+# \leq=⩽
+\ge=≥
+# \geq=⩾
+\equiv=≡
+\notequiv=≢
+\approx=≈
+\vdots=⋮
+\nvdots=/⋮
+
+\langle=⟨
+\rangle=⟩
+\boy=♂
+\ver2=‖
+\circ=∘
+
+\sum=Σ
+\prod=Π
+\Int=∫
+
+\pm=±
+\rt=√
+\3rt=∛
+\4rt=∜
+
+\wedge=∧
+\vee=∨
+\neg=¬
+\xor=⊕
+
+\SN=ℕ
+\SZ=ℤ
+\SQ=ℚ
+\SR=ℝ
+\SC=ℂ
+\SP=ℙ
+\SA=𝔸
+\SV=𝕍
+\SU=𝕌
+
+\cross=×
+\times=×
+\cdot=•
+\Infty=∞
+
+---=—
+# &&=∧
+# ||=∨
+# <=>=⇔
+# =>=⇒
+
+\_Dn=Дано:
+\_Dt=Доказать:
+\_Dvo=Доказательство:
+\_Nt=Найти:
+\_Rsh=Решение:
+\_Ot=Ответ:
+
+# \Dn=--- Дано:
+# \Dt=--- Доказать:
+# \Dvo=--- Доказательство:
+# \Nt=--- Найти:
+# \Rsh=--- Решение:
+# \Ot=--- Ответ:
+\Dn=▶ Дано:
+\Dvo=▶ Доказательство:
+\Nt=▶ Найти:
+\Rsh=▶ Решение:
+\Ot=▶ Ответ
+\Usl=▶ Условие:
+
+\def =[[Определение]]\t
+\def_eq==def=
+
+\sop=сопр
+
+\neuo=н.у.о.
+
+\Lec=Было разобрано на лекции
