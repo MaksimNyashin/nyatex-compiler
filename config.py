@@ -25,8 +25,11 @@ symbols_source: str = path.join(current_path, "symbols.txt")
 cache: str = path.join(current_path, "cache.txt")
 
 def read_file_source() -> str:
-    with open(cache, "r", encoding="utf-8") as fi:
-        return fi.readline()
+    if path.exists(cache):
+        with open(cache, "r", encoding="utf-8") as fi:
+            return fi.readline()
+    else:
+        return ""
 
 def save_file_source(file_source: str) -> None:
     with open(cache, "w", encoding="utf-8") as fo:

@@ -16,3 +16,6 @@ class TLetterIteratorToken(TIteratorToken):
 
     def get_iterator(self) -> TIndexIteratorStop:
         return self._iterator
+
+    def update_number(cls, proto_num: str) -> int:
+        return ord(proto_num[0]) - ord('A') + 1

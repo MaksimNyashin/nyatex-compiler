@@ -20,19 +20,20 @@ from typing import cast
 class TTokenBohr:
     def __init__(self) -> None:
         symbols: list[tuple[str, TAction]] = [
-            (r"\IB%", lambda x: (EReturnCode.IN, TNumIteratorToken())),
-            (r"\ILB%", lambda x: (EReturnCode.IN, TLetterIteratorToken())),
-            (r"\IPB", lambda x: (EReturnCode.IN, TPointIteratorToken())),
-            (r"\IDB", lambda x: (EReturnCode.IN, TDashIteratorToken())),
-            (r"\IPLB", lambda x: (EReturnCode.IN, TPlusIteratorToken())),
-            (r"\IE", lambda x: (EReturnCode.OUT, "")),
+            (r"\IB%", lambda _: (EReturnCode.IN, TNumIteratorToken())),
+            (r"\ILB%", lambda _: (EReturnCode.IN, TLetterIteratorToken())),
+            (r"\IPB", lambda _: (EReturnCode.IN, TPointIteratorToken())),
+            (r"\IbB", lambda _: (EReturnCode.IN, TPointIteratorToken())),
+            (r"\IDB", lambda _: (EReturnCode.IN, TDashIteratorToken())),
+            (r"\IPLB", lambda _: (EReturnCode.IN, TPlusIteratorToken())),
+            (r"\IE", lambda _: (EReturnCode.OUT, "")),
             (r"\I ", lambda x: (EReturnCode.STAY, cast(TIteratorToken, x).get_iterator())),
-            ("\\NoNL\n", lambda x: (EReturnCode.STAY, "")),
-            ("\\codeB\n", lambda x: (EReturnCode.IN, TCodeToken())),
-            (r"\codeE", lambda x: (EReturnCode.OUT, "")),
-            (r"\&Wid", lambda x: (EReturnCode.IN, TLineWidthSetting())),
-            (r"\&CopyCode", lambda x: (EReturnCode.STAY, "")),
-            (r"\NL", lambda x: (EReturnCode.STAY, "")),
+            ("\\NoNL\n", lambda _: (EReturnCode.STAY, "")),
+            ("\\codeB\n", lambda _: (EReturnCode.IN, TCodeToken())),
+            (r"\codeE", lambda _: (EReturnCode.OUT, "")),
+            (r"\&Wid", lambda _: (EReturnCode.IN, TLineWidthSetting())),
+            (r"\&CopyCode", lambda _: (EReturnCode.STAY, "")),
+            (r"\NL", lambda _: (EReturnCode.STAY, "")),
         ]
         symbols.extend(
             (key, partial(lambda x, index: (EReturnCode.STAY, TSymbolToken(index)), index=key))

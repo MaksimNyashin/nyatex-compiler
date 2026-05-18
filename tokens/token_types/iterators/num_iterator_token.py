@@ -17,3 +17,5 @@ class TNumIteratorToken(TIteratorToken):
     def get_iterator(self) -> TIndexIteratorStop:
         return self._iterator
 
+    def update_number(cls, proto_num: str) -> int:
+        return int(proto_num)

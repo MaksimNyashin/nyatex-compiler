@@ -95,10 +95,13 @@ class TBaseTokenNumber(TBaseToken, ABC):
     def apply_num(self, num: int) -> None:
         ...
 
+    def update_number(cls, proto_num: str) -> int:
+        return 0
+
     def create(self, walker: TBohrWalker) -> None:
         val_str = read_number(walker)
         if val_str:
-            self.apply_num(int(val_str))
+            self.apply_num(self.update_number(val_str))
         super().create(walker)
 
 

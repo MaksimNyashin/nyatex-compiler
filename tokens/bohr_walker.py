@@ -33,7 +33,7 @@ class TBohrWalker:
 
 def save(text: str, file_source: str) -> None:
     file_dir, filename = file_source.rsplit('/', 1)
-    filename =  f"{filename.replace(' ', '_').rsplit('.', 1)[0]}.result2.txt"
+    filename =  f"{filename.replace(' ', '_').rsplit('.', 1)[0]}.res2.txt"
     destination = path.join(file_dir, filename)
     with open(destination, "w", encoding="utf-8") as fo:
         fo.write(text)
